@@ -1,0 +1,20 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true,
+      "package": "ApexAcademyLearningToCode",
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "versionDescription": ""
+    }
+  ],
+  "name": "apex-academy-learning-to-code",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "57.0",
+  "packageAliases": {
+    "ApexAcademyLearningToCode": "0HoDn000000oLvyKAE",
+    "ApexAcademyLearningToCode@0.1.0-1": "04tDn000000dotvIAA"
+  }
+}
